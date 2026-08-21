@@ -1,0 +1,6 @@
+pwd (print working directory) shows path of current dir
+ls (list) shows content of current dir
+cd [dir path] (change directory) changes to a different dir
+mkdir [name] (make directory) makes a new directory with the name
+code [name with extension] makes a new file with the name and opens it for editing
+clear clears terminal
